@@ -1,0 +1,167 @@
+
+    
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jCoders Courses</title>
+    <link rel="stylesheet" href="elonicss.css">
+   <style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background-color: #00aee8;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 1.5rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #e6e6e6;
+}
+
+main {
+    padding: 2rem;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.course-card {
+    background-color: white;
+    border: 2px solid #d4f2f9;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+    transform: scale(1.03);
+}
+
+.course-card img {
+    width: 50px;
+    margin-bottom: 0.5rem;
+}
+
+.course-card h3 {
+    font-size: 1.1rem;
+    color: #007eb9;
+}
+
+.course-card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0.5rem 0;
+}
+
+.course-card span {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: #00aee8;
+    font-weight: bold;
+}
+   </style>
+</head>
+<body>
+    <header>
+        <div class="logo">jCoders</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="course-container">
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>Elementary Coders</h3>
+                <p>Mosha 7-10 vjeç</p>
+                <span>48€</span>
+            </div>
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>Junior Coders</h3>
+                <p>Mosha 11-14 vjeç</p>
+                <span>48€</span>
+            </div>
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>Advanced Coders</h3>
+                <p>Mosha 11-14 vjeç</p>
+                <span>48€</span>
+            </div>
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>Web Fundamentals</h3>
+                <p>Mosha 15+ vjeç</p>
+                <span>48€</span>
+            </div>
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>JavaScript</h3>
+                <p>Mosha 15+ vjeç</p>
+                <span>48€</span>
+            </div>
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>Node.js</h3>
+                <p>Mosha 15+ vjeç</p>
+                <span>48€</span>
+            </div>
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>React.js</h3>
+                <p>Mosha 15+ vjeç</p>
+                <span>48€</span>
+            </div>
+            <div class="course-card">
+                <img src="https://img.icons8.com/ios-filled/50/code.png" alt="Course Icon">
+                <h3>Python</h3>
+                <p>Mosha 15+ vjeç</p>
+                <span>48€</span>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+</body>
+</html>

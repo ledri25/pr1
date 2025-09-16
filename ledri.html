@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color:  #eee;
+            width: 1000px;
+            margin: 30px auto;
+            display: grid;
+            grid-gap: 30px;
+            grid-template-rows: repeat(2,150px) ;
+            grid-template-columns: repeat(3,1fr) ;
+        }
+        .item{
+            padding: 20px;
+            font-size: 30px;
+            font-family: sans-serif;
+            color: white;
+        }
+        .black{
+            background-color: black;
+            grid-column-start:3;
+            grid-row-start: 2;
+        }
+        .pink{
+            background-color: pink;
+            grid-row-start: 2;
+            
+           
+        }
+        .green{
+            background-color: green;
+            grid-column-start: 2;
+           
+        }
+        .orange{
+            background-color: orange;
+            grid-row-start: 1;
+            grid-column-start: 3;
+        }
+        .red{
+            background-color: red;
+            grid-row-start:2 ;
+            grid-column-start: 2;
+        }
+        .blue{
+            background-color:blue;
+            grid-row-start: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+     <div class="item black">1.black</div>
+      <div class="item pink">2.pink</div>
+ <div class="item green">3.green</div>
+  <div class="item orange">4.orange</div>
+<div class="item red">5.red</div>
+   <div class="item blue">6.blue</div>
+  
+    </div>
+</body>
+</html>
